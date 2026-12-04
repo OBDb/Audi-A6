@@ -7,9 +7,6 @@ test_cases:
     VSS: 31
   response: '7E8 03 41 0D 1F '
 - expected_values:
-    VSS: 55
-  response: '7E8 03 41 0D 37 '
-- expected_values:
     VSS: 77
   response: '7E8 03 41 0D 4D '
 - expected_values:
@@ -21,3 +18,6 @@ test_cases:
 - expected_values:
     VSS: null
   response: 7E803410DFF
+- expected_values:
+    VSS: 68
+  response: '7E9 03 41 0D 44 '
