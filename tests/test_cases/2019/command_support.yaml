@@ -1,6 +1,7 @@
 model_year: 2019
 supported_commands_by_ecu:
   "7DF":
+  - 7DF.0104
   - 7DF.0106
   - 7DF.010C
   - 7DF.010D
@@ -19,6 +20,7 @@ supported_commands_by_ecu:
   - 0105:ECT
   - 0106:SHRTFT1
   - 0107:LONGFT1
+  - 010B:MAP
   - 010C:RPM
   - 010D:VSS
   - 010E:SPARKADV
@@ -30,6 +32,7 @@ supported_commands_by_ecu:
   - 011C:OBDSUP
   - 011F:RUNTM
   - 0121:MIL_DIST
+  - 0123:FRP
   - 012E:EVAP_PCT
   - 012F:FLI
   - 0130:WARM_UPS
@@ -194,7 +197,6 @@ unsupported_commands_by_ecu:
   "746":
   - 746.2227C4|fc=1:A6_WNDSHLD_TEMP
   "7DF":
-  - 7DF.0104
   - 7DF.0105
   "7E0":
   - 7E0.2211C4
