@@ -4,8 +4,8 @@ test_cases:
     ECT: 37
   response: "01051\n7E8 03 41 05 4D "
 - expected_values:
-    ECT: 36
-  response: '7E8 03 41 05 4C '
+    ECT: 12
+  response: '7E8 03 41 05 34 '
 - expected_values:
     ECT: 38
   response: '7E8 03 41 05 4E '
