@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     RPM: 1800.5
   response: 7E804410C1C22
+- expected_values:
+    RPM: 949
+  response: "7E9 04 41 0C 0E D0 \n7E8 04 41 0C 0E D4 "

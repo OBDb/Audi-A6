@@ -2,10 +2,12 @@ model_year: 2019
 supported_commands_by_ecu:
   "7DF":
   - 7DF.0104
+  - 7DF.0105
   - 7DF.0106
   - 7DF.010C
   - 7DF.010D
   - 7DF.0110
+  - 7DF.0111
   - 7DF.012F
   - 7DF.0131
   - 7DF.0134
@@ -196,8 +198,6 @@ unsupported_commands_by_ecu:
   - 715.222357:A6_CRASH_CNT_ROLL
   "746":
   - 746.2227C4|fc=1:A6_WNDSHLD_TEMP
-  "7DF":
-  - 7DF.0105
   "7E0":
   - 7E0.2211C4
   - 7E0.2211C5

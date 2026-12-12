@@ -4,8 +4,8 @@ test_cases:
     VSS: 0
   response: '7E8 03 41 0D 00 '
 - expected_values:
-    VSS: 31
-  response: '7E8 03 41 0D 1F '
+    VSS: 15
+  response: '7E8 03 41 0D 0F '
 - expected_values:
     VSS: 77
   response: '7E8 03 41 0D 4D '
