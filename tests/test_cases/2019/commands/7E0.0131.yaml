@@ -4,6 +4,9 @@ test_cases:
     CLR_DIST: 306
   response: '7E8 04 41 31 01 32 '
 - expected_values:
+    CLR_DIST: 525
+  response: '7E8 04 41 31 02 0D '
+- expected_values:
     CLR_DIST: 2541
   response: '7E8 04 41 31 09 ED '
 - expected_values:
