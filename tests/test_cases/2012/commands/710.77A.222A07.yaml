@@ -1,0 +1,14 @@
+command_id: 710.77A.222A07
+test_cases:
+- expected_values:
+    A6_SSB_V: 13.994
+  response: 77A05622A07270A
+- expected_values:
+    A6_SSB_V: 14.481
+  response: 77A05622A0728F1
+- expected_values:
+    A6_SSB_V: 14.623
+  response: 77A05622A07297F
+- expected_values:
+    A6_SSB_V: 14.762
+  response: 77A05622A072A0A

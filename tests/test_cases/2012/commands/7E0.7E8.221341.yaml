@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221341
+test_cases:
+- expected_values:
+    A6_PQ35_CAMS_END: 1988
+  response: 7E80562134126D4

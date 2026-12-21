@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22113F
+test_cases:
+- expected_values:
+    A6_FUEL_CONS: 1.41
+  response: 7E80562113F008D

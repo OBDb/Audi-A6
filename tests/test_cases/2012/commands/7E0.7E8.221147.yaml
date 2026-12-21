@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221147
+test_cases:
+- expected_values:
+    A6_MISFIRES_1000REV_C1: 4977
+  response: '7E8056211471371'
+- expected_values:
+    A6_MISFIRES_1000REV_C1: 16499
+  response: '7E8056211474073'

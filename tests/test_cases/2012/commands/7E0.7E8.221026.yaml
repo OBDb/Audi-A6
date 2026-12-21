@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221026
+test_cases:
+- expected_values:
+    A6_MQB_MAF_1_B1_RAW: 443.2
+  response: '7E8056210261150'

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2212FC
+test_cases:
+- expected_values:
+    A6_PQ35_THROT_VALVE_ADAPT: 81.78
+  response: 7E8056212FC1FF2
+- expected_values:
+    A6_PQ35_THROT_VALVE_ADAPT: 81.97
+  response: 7E8056212FC2005

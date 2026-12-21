@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221024
+test_cases:
+- expected_values:
+    A6_MQB_AIR_MASS_1: 121.4
+  response: 7E80562102404BE
+- expected_values:
+    A6_MQB_AIR_MASS_1: 186
+  response: '7E8056210240744'

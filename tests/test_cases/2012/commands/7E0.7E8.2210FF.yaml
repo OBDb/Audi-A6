@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210FF
+test_cases:
+- expected_values:
+    A6_PQ35_INJ_DEV_CYL_1: -0.78
+  response: 7E8056210FFFFB2
+- expected_values:
+    A6_PQ35_INJ_DEV_CYL_1: -0.68
+  response: 7E8056210FFFFBC

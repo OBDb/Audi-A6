@@ -1,0 +1,5 @@
+command_id: 7E1.221002
+test_cases:
+- expected_values:
+    A6_TIRE_FL_SPD_V3: 48.8
+  response: 7E90562100201E8

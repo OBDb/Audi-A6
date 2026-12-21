@@ -1,0 +1,8 @@
+command_id: 7E0.22115E
+test_cases:
+- expected_values:
+    A6_PQ35_TIME_LAST_REGEN: 2.8459271522236446e-06
+  response: 7E80762115E00006FE9
+- expected_values:
+    A6_PQ35_TIME_LAST_REGEN: 2.8604304634814428e-06
+  response: 7E80762115E0000707B
