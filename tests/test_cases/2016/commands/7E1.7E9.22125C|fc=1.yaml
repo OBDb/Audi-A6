@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22125C|fc=1
+test_cases:
+- expected_values:
+    A6_CLU_1_NOMINAL_P: 3.26
+  response: 7E90562125C0146

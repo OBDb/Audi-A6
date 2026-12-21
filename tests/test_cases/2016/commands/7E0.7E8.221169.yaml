@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221169
+test_cases:
+- expected_values:
+    A6_PQ35_FUEL_P_HIGH: 2500
+  response: '7E8056211690019'
+- expected_values:
+    A6_PQ35_FUEL_P_HIGH: 308700
+  response: 7E8056211690C0F
+- expected_values:
+    A6_PQ35_FUEL_P_HIGH: 383900
+  response: 7E8056211690EFF

@@ -1,0 +1,5 @@
+command_id: 710.77A.222A0D|fc=1
+test_cases:
+- expected_values:
+    A6_BAT_COND_DISPLAY: 60
+  response: 77A04622A0D06

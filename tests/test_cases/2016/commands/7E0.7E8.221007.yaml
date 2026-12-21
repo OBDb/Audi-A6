@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221007
+test_cases:
+- expected_values:
+    A6_PQ35_CAMS_START: 1626
+  response: 7E8056210071FC2
+- expected_values:
+    A6_PQ35_CAMS_START: 1626.6
+  response: 7E8056210071FC5
+- expected_values:
+    A6_PQ35_CAMS_START: 1628
+  response: 7E8056210071FCC

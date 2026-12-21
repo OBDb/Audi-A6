@@ -1,0 +1,7 @@
+command_id: 7E1.7E9.221101
+test_cases:
+- expected_values:
+    A6_ADPT_CNT_TSF_LOCKUP: 221
+  response: |-
+    7E9100962110100DD1D
+    7E921E20147AAAAAAAA

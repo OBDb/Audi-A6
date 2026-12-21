@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2214C7
+test_cases:
+- expected_values:
+    A6_PQ35_PRE_INJ_1_START: 3.78
+  response: 7E8056214C700BD
+- expected_values:
+    A6_PQ35_PRE_INJ_1_START: 6.26
+  response: 7E8056214C70139
+- expected_values:
+    A6_PQ35_PRE_INJ_1_START: -0.22
+  response: 7E8056214C7FFF5

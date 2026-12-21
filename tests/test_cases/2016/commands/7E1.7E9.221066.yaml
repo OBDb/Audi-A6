@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221066
+test_cases:
+- expected_values:
+    A6_STATIC_TQ_LIM: 130
+  response: '7E9056210660082'

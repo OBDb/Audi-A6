@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2225CF
+test_cases:
+- expected_values:
+    A6_OIL_P_TGT: 200
+  response: 7E8056225CF07D0
+- expected_values:
+    A6_OIL_P_TGT: 247.5
+  response: 7E8056225CF09AB

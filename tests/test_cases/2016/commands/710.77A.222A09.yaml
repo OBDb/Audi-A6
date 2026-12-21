@@ -1,0 +1,5 @@
+command_id: 710.77A.222A09
+test_cases:
+- expected_values:
+    A6_SSB_C: 2.833
+  response: 77A06622A092DD1D1

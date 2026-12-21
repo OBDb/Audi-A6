@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221120|fc=1
+test_cases:
+- expected_values:
+    A6_CLU_1_LO_ADPT_POINT: 2.782
+  response: 7E9056211200ADE

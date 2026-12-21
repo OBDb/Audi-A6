@@ -1,0 +1,5 @@
+command_id: 7E0.22121E
+test_cases:
+- expected_values:
+    A6_SPEC_VALUE_RAIL_P: 555200
+  response: 7E80562121E15B0

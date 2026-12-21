@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210F6
+test_cases:
+- expected_values:
+    A6_MIS_PER_1000_2_7E0: 4742
+  response: 7E8056210F61286
+- expected_values:
+    A6_MIS_PER_1000_2_7E0: 5189
+  response: 7E8056210F61445
+- expected_values:
+    A6_MIS_PER_1000_2_7E0: 5514
+  response: 7E8056210F6158A

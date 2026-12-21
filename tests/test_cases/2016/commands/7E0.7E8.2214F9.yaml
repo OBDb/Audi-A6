@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2214F9
+test_cases:
+- expected_values:
+    A6_MAIN_CAT_AGING: 0.199
+  response: 7E8056214F9FFFF

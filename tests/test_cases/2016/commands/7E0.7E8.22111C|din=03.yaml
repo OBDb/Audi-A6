@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22111C|din=03
+test_cases:
+- expected_values:
+    A6_FUEL_T_7E0_2: 15.7
+  response: 7E80562111C0B48

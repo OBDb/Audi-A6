@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22162D
+test_cases:
+- expected_values:
+    A6_PQ35_FUEL_T: 15.3
+  response: 7E80562162D0B44
+- expected_values:
+    A6_PQ35_FUEL_T: 16
+  response: 7E80562162D0B4B
+- expected_values:
+    A6_PQ35_FUEL_T: 16.7
+  response: 7E80562162D0B52

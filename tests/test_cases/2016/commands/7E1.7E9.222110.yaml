@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.222110
+test_cases:
+- expected_values:
+    A6_ENG_SPEC_TQ_DURING: 153
+  response: '7E9056221100099'

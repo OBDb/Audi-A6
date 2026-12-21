@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22105A
+test_cases:
+- expected_values:
+    A6_BAT_V: 57.36
+  response: 7E80562105A0B34
+- expected_values:
+    A6_BAT_V: 57.6
+  response: 7E80562105A0B40
+- expected_values:
+    A6_BAT_V: 57.76
+  response: 7E80562105A0B48

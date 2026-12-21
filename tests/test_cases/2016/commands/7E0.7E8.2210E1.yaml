@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210E1
+test_cases:
+- expected_values:
+    A6_INJ_5_RAIL_P_3: 0.0036
+  response: 7E8056210E10048

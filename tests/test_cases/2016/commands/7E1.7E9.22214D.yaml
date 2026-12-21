@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22214D
+test_cases:
+- expected_values:
+    A6_MQB_DL382_CLUTCH_2_P: -1
+  response: 7E90562214D0003

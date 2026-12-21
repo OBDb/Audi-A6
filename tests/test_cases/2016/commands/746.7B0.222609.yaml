@@ -1,0 +1,5 @@
+command_id: 746.7B0.222609
+test_cases:
+- expected_values:
+    A6_AAT_746: 9.5
+  response: 7B00462260977

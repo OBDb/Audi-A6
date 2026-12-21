@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2225CD
+test_cases:
+- expected_values:
+    A6_OIL_P: 215
+  response: 7E8056225CD0866
+- expected_values:
+    A6_OIL_P: 234.2
+  response: 7E8056225CD0926
+- expected_values:
+    A6_OIL_P: 254.1
+  response: 7E8056225CD09ED

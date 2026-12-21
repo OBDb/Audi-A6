@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211C8
+test_cases:
+- expected_values:
+    A6_FUEL_LOW_P_ACT: 0
+  response: 7E8056211C80000
+- expected_values:
+    A6_FUEL_LOW_P_ACT: 524.8
+  response: 7E8056211C81480

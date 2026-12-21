@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221064
+test_cases:
+- expected_values:
+    A6_DES_TQ_FILTERED: 1426
+  response: '7E9056210640592'

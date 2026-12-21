@@ -1,0 +1,5 @@
+command_id: 7E0.22114F
+test_cases:
+- expected_values:
+    A6_PQ35_SOOT_MASS_CALC: 26.08
+  response: 7E80562114F0A30
