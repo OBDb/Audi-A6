@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221180
+test_cases:
+- expected_values:
+    A6_MQB_DQ250_CORRECTION_VALUES_MAIN_P_ADAPT_LOW_P_ON_CLUTCH_1: -197.1
+  response: 7E90562118002B3

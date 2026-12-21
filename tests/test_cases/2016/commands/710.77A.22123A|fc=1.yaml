@@ -1,0 +1,7 @@
+command_id: 710.77A.22123A|fc=1
+test_cases:
+- expected_values:
+    A6_BZE_Q_LAD: 2186700.9
+  response: |-
+    77A100962123A014DAA
+    77A21012FCEAAAAAAAA

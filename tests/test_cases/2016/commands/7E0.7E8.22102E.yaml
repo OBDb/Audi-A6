@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22102E
+test_cases:
+- expected_values:
+    A6_PQ35_ACCEL_PED_2: 488.6
+  response: 7E80562102E098B
+- expected_values:
+    A6_PQ35_ACCEL_PED_2: 605.8
+  response: 7E80562102E0BD5
+- expected_values:
+    A6_PQ35_ACCEL_PED_2: 615.6
+  response: 7E80562102E0C06

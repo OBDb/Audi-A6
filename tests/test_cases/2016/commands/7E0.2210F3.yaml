@@ -1,0 +1,5 @@
+command_id: 7E0.2210F3
+test_cases:
+- expected_values:
+    A6_PQ35_DPF_DIFF_P_2: 20
+  response: 7E8056210F30014

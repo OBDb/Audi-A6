@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221334|din=03
+test_cases:
+- expected_values:
+    A6_HIGH_P_EGR_ACTUATOR: 20.34
+  response: 7E80562133407F2

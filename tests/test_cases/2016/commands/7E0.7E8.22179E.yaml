@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22179E
+test_cases:
+- expected_values:
+    A6_EOT_PULS: 65
+  response: 7E80562179E0D35
+- expected_values:
+    A6_EOT_PULS: 73.3
+  response: 7E80562179E0D88
+- expected_values:
+    A6_EOT_PULS: 76.2
+  response: 7E80562179E0DA5

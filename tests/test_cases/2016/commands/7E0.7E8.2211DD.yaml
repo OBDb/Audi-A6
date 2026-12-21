@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211DD
+test_cases:
+- expected_values:
+    A6_INT_MANIFOLD_P_CMD: 1053.90625
+  response: 7E8056211DD34B2
+- expected_values:
+    A6_INT_MANIFOLD_P_CMD: 1253.51562
+  response: 7E8056211DD3EAD
+- expected_values:
+    A6_INT_MANIFOLD_P_CMD: 1344.53125
+  response: 7E8056211DD433A

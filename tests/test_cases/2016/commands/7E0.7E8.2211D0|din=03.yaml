@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211D0|din=03
+test_cases:
+- expected_values:
+    A6_HIGH_P_TURBOCHARGER_ACT_V: 1212
+  response: 7E8056211D017AC

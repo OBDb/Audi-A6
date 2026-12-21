@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221260
+test_cases:
+- expected_values:
+    A6_P_CLU_1: 0.021
+  response: '7E9056212600015'

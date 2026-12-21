@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2225D0
+test_cases:
+- expected_values:
+    A6_OIL_P_CTRL_VLV: 58.39
+  response: 7E8056225D016CF
+- expected_values:
+    A6_OIL_P_CTRL_VLV: 61.35
+  response: 7E8056225D017F7
+- expected_values:
+    A6_OIL_P_CTRL_VLV: 63.01
+  response: 7E8056225D0189D

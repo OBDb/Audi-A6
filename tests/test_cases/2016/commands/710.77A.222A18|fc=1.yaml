@@ -1,0 +1,5 @@
+command_id: 710.77A.222A18|fc=1
+test_cases:
+- expected_values:
+    A6_ENTIRE_ENERGY: 7795.9
+  response: 77A06622A18013087

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221421
+test_cases:
+- expected_values:
+    A6_EGT_PRE_CAT_MODELED: -266.6
+  response: '7E8056214210041'
+- expected_values:
+    A6_EGT_PRE_CAT_MODELED: -245.3
+  response: '7E8056214210116'
+- expected_values:
+    A6_EGT_PRE_CAT_MODELED: -166.5
+  response: 7E805621421042A

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211F1
+test_cases:
+- expected_values:
+    A6_PQ35_TRANS_IN_SPD: 0
+  response: 7E8056211F10000
+- expected_values:
+    A6_PQ35_TRANS_IN_SPD: 814
+  response: 7E8056211F1065C
+- expected_values:
+    A6_PQ35_TRANS_IN_SPD: 1066
+  response: 7E8056211F10854

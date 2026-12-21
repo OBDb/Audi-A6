@@ -1,0 +1,5 @@
+command_id: 7E0.2216A9
+test_cases:
+- expected_values:
+    A6_PQ35_ODO_2: 183166
+  response: 7E8076216A90002CB7E

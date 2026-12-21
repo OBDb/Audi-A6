@@ -1,0 +1,7 @@
+command_id: 7E1.7E9.221009
+test_cases:
+- expected_values:
+    A6_MQB_DQ250_SPD_OUTPUT: 0
+  response: |-
+    7E9100962100900DD1D
+    7E921E20147AAAAAAAA

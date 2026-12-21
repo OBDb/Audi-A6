@@ -1,0 +1,5 @@
+command_id: 7E1.221003
+test_cases:
+- expected_values:
+    A6_TIRE_RR_SPD_V3: 30.2
+  response: 7E905621003012E

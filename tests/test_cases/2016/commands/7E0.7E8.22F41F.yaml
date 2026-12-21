@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    A6_RUNTM: 436
+  response: 7E80562F41F01B4
+- expected_values:
+    A6_RUNTM: 539
+  response: 7E80562F41F021B
+- expected_values:
+    A6_RUNTM: 637
+  response: 7E80562F41F027D

@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.2238F1|fc=1
+test_cases:
+- expected_values:
+    A6_LAUNCH_CTRL_CNT: 0
+  response: 7E9056238F10000

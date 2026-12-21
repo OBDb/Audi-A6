@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221093
+test_cases:
+- expected_values:
+    A6_CAM_ADPT_INT_PHASE: 16.39165
+  response: 7E80562109302EA

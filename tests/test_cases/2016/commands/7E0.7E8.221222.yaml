@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221222
+test_cases:
+- expected_values:
+    A6_TQ_LOSS_ADPT_AC_COMP_GEAR: 0
+  response: '7E8056212220000'

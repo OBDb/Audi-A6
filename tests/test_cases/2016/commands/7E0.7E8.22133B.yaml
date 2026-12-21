@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22133B
+test_cases:
+- expected_values:
+    A6_PQ35_CAMS_SPD: 0
+  response: 7E80562133B0000
+- expected_values:
+    A6_PQ35_CAMS_SPD: 720
+  response: 7E80562133B0960
+- expected_values:
+    A6_PQ35_CAMS_SPD: 888.9
+  response: 7E80562133B0B93

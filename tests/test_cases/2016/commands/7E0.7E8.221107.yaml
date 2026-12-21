@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221107
+test_cases:
+- expected_values:
+    A6_INJ_AMOUNT_DEV_CYL_5: 0
+  response: '7E8056211070000'
+- expected_values:
+    A6_INJ_AMOUNT_DEV_CYL_5: 0.16
+  response: '7E8056211070010'
+- expected_values:
+    A6_INJ_AMOUNT_DEV_CYL_5: 0.23
+  response: '7E8056211070017'
