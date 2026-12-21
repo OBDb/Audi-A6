@@ -1,0 +1,11 @@
+command_id: 746.7B0.222612
+test_cases:
+- expected_values:
+    A6_CLIMATE_T_AFTER_EVAP: 1.33333
+  response: 7B0056226120474
+- expected_values:
+    A6_CLIMATE_T_AFTER_EVAP: 1.33333
+  response: 7B00562261204FA
+- expected_values:
+    A6_CLIMATE_T_AFTER_EVAP: 1.66667
+  response: 7B005622612054D

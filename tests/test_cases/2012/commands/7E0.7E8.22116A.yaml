@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22116A
+test_cases:
+- expected_values:
+    A6_PQ35_FUEL_P_HIGH_CMD: 438200
+  response: 7E80562116A111E
+- expected_values:
+    A6_PQ35_FUEL_P_HIGH_CMD: 983500
+  response: 7E80562116A266B

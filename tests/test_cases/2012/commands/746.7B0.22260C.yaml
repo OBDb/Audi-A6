@@ -1,0 +1,8 @@
+command_id: 746.7B0.22260C
+test_cases:
+- expected_values:
+    A6_CLIMATE_FR_L_DEFL_T: 23.66667
+  response: 7B00562260C47F9
+- expected_values:
+    A6_CLIMATE_FR_L_DEFL_T: 24
+  response: 7B00562260C4813

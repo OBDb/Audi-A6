@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221148
+test_cases:
+- expected_values:
+    A6_PQ35_FUEL_METER: 38.06
+  response: 7E8056211480EDE
+- expected_values:
+    A6_PQ35_FUEL_METER: 38.24
+  response: 7E8056211480EF0

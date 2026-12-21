@@ -1,0 +1,8 @@
+command_id: 7E0.2211BE
+test_cases:
+- expected_values:
+    A6_EOT_V2: 23.35
+  response: 7E8056211BE0B95
+- expected_values:
+    A6_EOT_V2: 44.15
+  response: 7E8056211BE0C65

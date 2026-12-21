@@ -1,0 +1,8 @@
+command_id: 7E0.2211CC
+test_cases:
+- expected_values:
+    A6_BOOST_REGULATOR_FEEDBACK: 76.82
+  response: 7E8056211CC1E02
+- expected_values:
+    A6_BOOST_REGULATOR_FEEDBACK: 81.56
+  response: 7E8056211CC1FDC

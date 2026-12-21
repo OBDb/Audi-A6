@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211BF
+test_cases:
+- expected_values:
+    A6_PQ35_FUEL_P_REG: 24.49
+  response: 7E8056211BF0991

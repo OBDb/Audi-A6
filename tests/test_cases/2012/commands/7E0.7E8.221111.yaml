@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221111
+test_cases:
+- expected_values:
+    A6_PQ35_RAD_COOL_T_CMD: 90.5
+  response: 7E8056211110E34

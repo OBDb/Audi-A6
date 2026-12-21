@@ -1,0 +1,8 @@
+command_id: 7E0.22F42C
+test_cases:
+- expected_values:
+    A6_PQ35_HIGH_P_EGR_CLOSING_VAR_2: 5
+  response: 7E80462F42C05
+- expected_values:
+    A6_PQ35_HIGH_P_EGR_CLOSING_VAR_2: 21
+  response: 7E80462F42C15

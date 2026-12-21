@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22120F
+test_cases:
+- expected_values:
+    A6_C7_CLUTCH_0_T_CALCULATED: 130
+  response: 7E90562120F0514

@@ -1,0 +1,5 @@
+command_id: 7E1.222104
+test_cases:
+- expected_values:
+    A6_ATF_T: 22
+  response: 7E9046221043E

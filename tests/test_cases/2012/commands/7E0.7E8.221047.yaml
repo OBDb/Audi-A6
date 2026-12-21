@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221047
+test_cases:
+- expected_values:
+    A6_PQ35_ENG_TRQ: 266.2
+  response: 7E8056210470A66
+- expected_values:
+    A6_PQ35_ENG_TRQ: 352.4
+  response: 7E8056210470DC4

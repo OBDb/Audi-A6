@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221044
+test_cases:
+- expected_values:
+    A6_DPF_SFC_T: 157.2
+  response: 7E80562104410CF
