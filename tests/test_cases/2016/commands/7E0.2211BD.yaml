@@ -2,4 +2,10 @@ command_id: 7E0.2211BD
 test_cases:
 - expected_values:
     A6_EOT_ECM: null
+  response: 7E8056211BD3AFD
+- expected_values:
+    A6_EOT_ECM: null
   response: 7E8056211BD3C21
+- expected_values:
+    A6_EOT_ECM: null
+  response: 7E8056211BD3ED5
