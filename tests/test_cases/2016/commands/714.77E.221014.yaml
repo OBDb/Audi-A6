@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     A6_AAT: 8.5
   response: '77E0462101475'
+- expected_values:
+    A6_AAT: 9
+  response: '77E0462101476'
+- expected_values:
+    A6_AAT: 9.5
+  response: '77E0462101477'
+- expected_values:
+    A6_AAT: 10
+  response: '77E0462101478'
