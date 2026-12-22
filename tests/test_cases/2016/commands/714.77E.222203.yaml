@@ -3,3 +3,24 @@ test_cases:
 - expected_values:
     A6_ODO_DASH: 255
   response: 77E0662220302CB95
+- expected_values:
+    A6_ODO_DASH: 255
+  response: 77E0662220302CB96
+- expected_values:
+    A6_ODO_DASH: 255
+  response: 77E0662220302CB97
+- expected_values:
+    A6_ODO_DASH: 255
+  response: 77E0662220302CB98
+- expected_values:
+    A6_ODO_DASH: 255
+  response: 77E0662220302CB99
+- expected_values:
+    A6_ODO_DASH: 255
+  response: 77E0662220302CB9A
+- expected_values:
+    A6_ODO_DASH: 255
+  response: 77E0662220302CB9B
+- expected_values:
+    A6_ODO_DASH: 255
+  response: 77E0662220302CB9C

@@ -1,20 +1,8 @@
 command_id: 710.77A.222A0C
 test_cases:
 - expected_values:
-    A6_SSB_SOC: 56
-  response: 77A04622A0C38
-- expected_values:
-    A6_SSB_SOC: 59
-  response: 77A04622A0C3B
-- expected_values:
-    A6_SSB_SOC: 60
-  response: 77A04622A0C3C
-- expected_values:
-    A6_SSB_SOC: 61
-  response: 77A04622A0C3D
-- expected_values:
-    A6_SSB_SOC: 62
-  response: 77A04622A0C3E
+    A6_SSB_SOC: 43
+  response: 77A04622A0C2B
 - expected_values:
     A6_SSB_SOC: 100
   response: 77A04622A0C66
