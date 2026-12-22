@@ -5,13 +5,13 @@ test_cases:
   response: 7E8056211BD3607
 - expected_values:
     A6_EOT_ECM: null
+  response: 7E8056211BD3ABE
+- expected_values:
+    A6_EOT_ECM: null
   response: 7E8056211BD3AFD
 - expected_values:
     A6_EOT_ECM: null
   response: 7E8056211BD3E02
-- expected_values:
-    A6_EOT_ECM: null
-  response: 7E8056211BD3E38
 - expected_values:
     A6_EOT_ECM: null
   response: 7E8056211BD3F06
