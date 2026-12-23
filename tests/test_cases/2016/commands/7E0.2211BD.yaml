@@ -2,16 +2,16 @@ command_id: 7E0.2211BD
 test_cases:
 - expected_values:
     A6_EOT_ECM: null
-  response: 7E8056211BD3607
+  response: 7E8056211BD3544
 - expected_values:
     A6_EOT_ECM: null
   response: 7E8056211BD3716
 - expected_values:
     A6_EOT_ECM: null
+  response: 7E8056211BD3901
+- expected_values:
+    A6_EOT_ECM: null
   response: 7E8056211BD3AFD
 - expected_values:
     A6_EOT_ECM: null
-  response: 7E8056211BD3E02
-- expected_values:
-    A6_EOT_ECM: null
-  response: 7E8056211BD3F06
+  response: 7E8056211BD4327
