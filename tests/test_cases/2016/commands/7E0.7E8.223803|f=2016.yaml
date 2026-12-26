@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2016 3.0 TDI.
+command_id: 7E0.7E8.223803|f=2016
+test_cases:
+- expected_values:
+    A6_TDI_DPF_RATE: 0.0
+  response: '7E8056238030000'
+- expected_values:
+    A6_TDI_DPF_RATE: 0.0175
+  response: '7E80562380300E7'

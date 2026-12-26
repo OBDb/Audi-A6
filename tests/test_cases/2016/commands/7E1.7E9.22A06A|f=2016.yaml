@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2016 3.0 TDI.
+command_id: 7E1.7E9.22A06A|f=2016
+test_cases:
+- expected_values:
+    A6_TDI_GEAR_CODE: -2.0
+  response: '7E90462A06A00'
+- expected_values:
+    A6_TDI_GEAR_CODE: 5.0
+  response: '7E90462A06A07'

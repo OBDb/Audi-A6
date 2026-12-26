@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2016 3.0 TDI.
+command_id: 7E0.7E8.223056|f=2016
+test_cases:
+- expected_values:
+    A6_TDI_REGEN_FUEL: 0.0
+  response: '7E8056230560000'
+- expected_values:
+    A6_TDI_REGEN_FUEL: 2.0
+  response: '7E80562305602F6'

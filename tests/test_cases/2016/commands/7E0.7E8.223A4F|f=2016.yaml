@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2016 3.0 TDI.
+command_id: 7E0.7E8.223A4F|f=2016
+test_cases:
+- expected_values:
+    A6_TDI_DEF_AVG: 0.0
+  response: '7E805623A4F0000'
+- expected_values:
+    A6_TDI_DEF_AVG: 1.0
+  response: '7E805623A4F0263'

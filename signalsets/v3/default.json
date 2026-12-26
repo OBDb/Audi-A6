@@ -523,6 +523,10 @@
   "signals": [
     {"id": "A6_PQ35_EGR_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Exhaust gas recirculation valve duty"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10C4"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_EGR_PUMP", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "EGR cooler pump duty cycle", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D0"}, "freq": 3600, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015], "from": 2017 },
   "signals": [
     {"id": "A6_PQ35_INJ_1_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 1"}
@@ -1795,9 +1799,25 @@
   "signals": [
     {"id": "A6_REDUCING_AGENT_TANK_ACT", "path": "Engine", "fmt": { "len": 16, "max": 131, "div": 500, "unit": "liters" }, "name": "Reducing agent tank volume, act. value filtered"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1A8A"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_RAD_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Radiator outlet coolant temperature", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AB8"}, "freq": 1, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
     {"id": "A6_FUEL_P_LOW_ACT", "path": "Fuel", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "kilopascal" }, "name": "Fuel pressure, low actual"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1AC0"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_CACT", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Charge air cooler outlet temperature", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1AE0"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_EGR_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "EGR cooler outlet temperature", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1AE8"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_FUEL_T", "path": "Fuel", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Fuel temperature", "description": "Experimental for the 2016 3.0 TDI."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "1AF9"}, "freq": 1,
   "signals": [
@@ -1995,6 +2015,38 @@
   "signals": [
     {"id": "A6_OIL_P_VLV_PISTON", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "percent" }, "name": "Oil pressure valve for piston cooling nozzles, control switch button ratio"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3018"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_FAN_2", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Cooling fan 2 duty cycle", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "301A"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_FAN_1", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Cooling fan 1 duty cycle", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3056"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_REGEN_FUEL", "path": "Fuel", "fmt": { "len": 16, "max": 172.9155672823, "div": 379, "unit": "gallons" }, "name": "Fuel used since regeneration", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30DB"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_EOT_1", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Engine oil temperature 1", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30E5"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_BLOCK_T", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Engine block temperature", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3217"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_SCR_T_AVG", "path": "Emissions", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Mean SCR catalyst temperature", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32CD"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_DEF_PUMP", "path": "Emissions", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "DEF pump duty cycle", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3803"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_DPF_RATE", "path": "Emissions", "fmt": { "len": 16, "max": 4.9647727273, "div": 13200, "unit": "scalar" }, "name": "DPF loading rate (g/mi)", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "381D"}, "freq": 1,
   "signals": [
     {"id": "A6_OIL_P_ACT_7E0_2_7E0", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "kilopascal" }, "name": "Oil pressure, actual value"}
@@ -2046,6 +2098,14 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "39FF"}, "freq": 1,
   "signals": [
     {"id": "A6_BYPASS_VLV_HIGH_P", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "percent" }, "name": "Bypass valve high pressure turbine inlet, activation"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A4F"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_DEF_AVG", "path": "Emissions", "fmt": { "len": 16, "max": 107.2585924714, "div": 611, "unit": "scalar" }, "name": "Mean DEF use since refill (gal/1000 mi)", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A59"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_EOT_2", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Engine oil temperature 2", "description": "Experimental for the 2016 3.0 TDI."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3D01"}, "freq": 1,
   "signals": [
@@ -3269,6 +3329,22 @@
 { "hdr": "7E1", "rax": "7E9", "fcm1": true, "dbg": true, "cmd": {"22": "70E1"}, "freq": 0.25,
   "signals": [
     {"id": "A6_INPUT_SHFT_SPD_2", "path": "Movement", "fmt": { "len": 16, "max": 32766, "min": -32769, "add": -1, "sign": true, "unit": "rpm" }, "name": "Input shaft speed 2"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A002"}, "freq": 5, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_INPUT_RPM", "path": "Transmission", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Transmission input speed", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A008"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 419, "min": -40, "mul": 9, "div": 5, "add": -40, "unit": "fahrenheit" }, "name": "Transmission oil temperature", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A022"}, "freq": 5, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_OUTPUT_RPM", "path": "Transmission", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Transmission output speed", "description": "Experimental for the 2016 3.0 TDI."}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A06A"}, "freq": 5, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "A6_TDI_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 253, "min": -2, "add": -2, "unit": "scalar" }, "name": "Current gear code", "description": "Experimental for the 2016 3.0 TDI."}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "F40D"}, "freq": 0.25, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
