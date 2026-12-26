@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2016 3.0 TDI.
+command_id: 7E1.7E9.22A022|f=2016
+test_cases:
+- expected_values:
+    A6_TDI_OUTPUT_RPM: 0.0
+  response: '7E90562A0220000'
+- expected_values:
+    A6_TDI_OUTPUT_RPM: 1000.75
+  response: '7E90562A0220FA3'

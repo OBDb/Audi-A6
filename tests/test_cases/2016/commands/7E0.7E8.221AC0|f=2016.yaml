@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2016 3.0 TDI.
+command_id: 7E0.7E8.221AC0|f=2016
+test_cases:
+- expected_values:
+    A6_TDI_CACT: -460.0
+  response: '7E805621AC00000'
+- expected_values:
+    A6_TDI_CACT: 97.28
+  response: '7E805621AC00C18'
