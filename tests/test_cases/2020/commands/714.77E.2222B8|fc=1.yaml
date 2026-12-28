@@ -6,3 +6,24 @@ test_cases:
 - expected_values:
     A6_ODO_MILEAGE_HR: 94027.538
   response: 77E076222B8059ABF12
+- expected_values:
+    A6_ODO_MILEAGE_HR: 94027.56
+  response: 77E076222B8059ABF28
+- expected_values:
+    A6_ODO_MILEAGE_HR: 94028.206
+  response: 77E076222B8059AC1AE
+- expected_values:
+    A6_ODO_MILEAGE_HR: 94029.077
+  response: 77E076222B8059AC515
+- expected_values:
+    A6_ODO_MILEAGE_HR: 94030.176
+  response: 77E076222B8059AC960
+- expected_values:
+    A6_ODO_MILEAGE_HR: 94030.9
+  response: 77E076222B8059ACC34
+- expected_values:
+    A6_ODO_MILEAGE_HR: 94030.901
+  response: 77E076222B8059ACC35
+- expected_values:
+    A6_ODO_MILEAGE_HR: 94030.902
+  response: 77E076222B8059ACC36
