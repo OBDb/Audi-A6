@@ -1,0 +1,23 @@
+command_id: 710.77A.222A18|fc=1
+test_cases:
+- expected_values:
+    A6_ENTIRE_ENERGY: 8218.5
+  response: 77A06622A18014109
+- expected_values:
+    A6_ENTIRE_ENERGY: 8219.1
+  response: 77A06622A1801410F
+- expected_values:
+    A6_ENTIRE_ENERGY: 8219.2
+  response: 77A06622A18014110
+- expected_values:
+    A6_ENTIRE_ENERGY: 8219.3
+  response: 77A06622A18014111
+- expected_values:
+    A6_ENTIRE_ENERGY: 8220.8
+  response: 77A06622A18014120
+- expected_values:
+    A6_ENTIRE_ENERGY: 8221.3
+  response: 77A06622A18014125
+- expected_values:
+    A6_ENTIRE_ENERGY: 8222
+  response: 77A06622A1801412C

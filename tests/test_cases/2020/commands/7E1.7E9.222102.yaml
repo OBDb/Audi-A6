@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.222102
+test_cases:
+- expected_values:
+    A6_MQB_TCM_TRANSMISSION_INPUT_SPD: 0
+  response: '7E9056221020000'
+- expected_values:
+    A6_MQB_TCM_TRANSMISSION_INPUT_SPD: 977
+  response: 7E9056221020F44
+- expected_values:
+    A6_MQB_TCM_TRANSMISSION_INPUT_SPD: 979
+  response: 7E9056221020F4C
+- expected_values:
+    A6_MQB_TCM_TRANSMISSION_INPUT_SPD: 980
+  response: 7E9056221020F50
+- expected_values:
+    A6_MQB_TCM_TRANSMISSION_INPUT_SPD: 984
+  response: 7E9056221020F60

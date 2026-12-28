@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2229F7
+test_cases:
+- expected_values:
+    A6_DPF_FIELD_REGEN: 0
+  response: 7E8056229F70000

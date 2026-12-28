@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.222002
+test_cases:
+- expected_values:
+    A6_ENG_TQ_7E1: 6
+  response: '7E9056220020006'
+- expected_values:
+    A6_ENG_TQ_7E1: 2768
+  response: 7E9056220020AD0
+- expected_values:
+    A6_ENG_TQ_7E1: 3268
+  response: 7E9056220020CC4
+- expected_values:
+    A6_ENG_TQ_7E1: 3272
+  response: 7E9056220020CC8
+- expected_values:
+    A6_ENG_TQ_7E1: 3273
+  response: 7E9056220020CC9

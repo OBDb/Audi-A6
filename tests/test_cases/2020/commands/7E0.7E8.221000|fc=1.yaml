@@ -1,0 +1,38 @@
+command_id: 7E0.7E8.221000|fc=1
+test_cases:
+- expected_values:
+    A6_AAT_7E0: -48
+  response: |-
+    7E81010621000000000
+    7E821001ACE423E4000
+    7E82200000000000000
+- expected_values:
+    A6_AAT_7E0: -48
+  response: |-
+    7E81010621000000000
+    7E821001ACE430E4000
+    7E82200000000000000
+- expected_values:
+    A6_AAT_7E0: -48
+  response: |-
+    7E81010621000000000
+    7E821001ACE43474000
+    7E82200000000000000
+- expected_values:
+    A6_AAT_7E0: -48
+  response: |-
+    7E81010621000000000
+    7E821001ACE43864000
+    7E82200000000000000
+- expected_values:
+    A6_AAT_7E0: -48
+  response: |-
+    7E81010621000000000
+    7E821001ACE44EB0000
+    7E82200000000000000
+- expected_values:
+    A6_AAT_7E0: -48
+  response: |-
+    7E81010621000000000
+    7E821001ACE453A0000
+    7E82200000000000000

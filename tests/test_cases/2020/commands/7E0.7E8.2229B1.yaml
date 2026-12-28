@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2229B1
+test_cases:
+- expected_values:
+    A6_REMAINING_DIST_UNTIL: 5741
+  response: 7E8076229B10001C084

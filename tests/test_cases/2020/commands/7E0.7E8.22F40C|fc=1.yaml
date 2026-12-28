@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F40C|fc=1
+test_cases:
+- expected_values:
+    A6_RPM: 0
+  response: 7E80562F40C0000
+- expected_values:
+    A6_RPM: 977
+  response: 7E80562F40C0F44
+- expected_values:
+    A6_RPM: 982
+  response: 7E80562F40C0F58

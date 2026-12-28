@@ -1,0 +1,11 @@
+command_id: 710.77A.222A15|fc=1
+test_cases:
+- expected_values:
+    A6_ENERGY_BALANCE_LAST: 0.5
+  response: 77A05622A150032
+- expected_values:
+    A6_ENERGY_BALANCE_LAST: 7.9
+  response: 77A05622A150316
+- expected_values:
+    A6_ENERGY_BALANCE_LAST: 9.9
+  response: 77A05622A1503DE

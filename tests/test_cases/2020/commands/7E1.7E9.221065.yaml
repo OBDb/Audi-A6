@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221065
+test_cases:
+- expected_values:
+    A6_FRICTION_TQ: 0
+  response: '7E9056210650000'
+- expected_values:
+    A6_FRICTION_TQ: 1426
+  response: '7E9056210650592'

@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.2270D6
+test_cases:
+- expected_values:
+    A6_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D6025B
+- expected_values:
+    A6_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D60260
+- expected_values:
+    A6_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D60268
+- expected_values:
+    A6_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D6026C
+- expected_values:
+    A6_AUX_HYDRAULIC_PMP_RPM: 64
+  response: 7E9056270D60276
+- expected_values:
+    A6_AUX_HYDRAULIC_PMP_RPM: 96
+  response: 7E9056270D603EC

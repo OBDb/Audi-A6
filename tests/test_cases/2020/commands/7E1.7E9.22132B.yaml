@@ -1,0 +1,23 @@
+command_id: 7E1.7E9.22132B
+test_cases:
+- expected_values:
+    A6_MQB_DL382_P_SENSOR_2_T: 14
+  response: 7E90562132B000E
+- expected_values:
+    A6_MQB_DL382_P_SENSOR_2_T: 15
+  response: 7E90562132B000F
+- expected_values:
+    A6_MQB_DL382_P_SENSOR_2_T: 21
+  response: 7E90562132B0015
+- expected_values:
+    A6_MQB_DL382_P_SENSOR_2_T: 26
+  response: 7E90562132B001A
+- expected_values:
+    A6_MQB_DL382_P_SENSOR_2_T: 27
+  response: 7E90562132B001B
+- expected_values:
+    A6_MQB_DL382_P_SENSOR_2_T: 40
+  response: 7E90562132B0028
+- expected_values:
+    A6_MQB_DL382_P_SENSOR_2_T: 43
+  response: 7E90562132B002B

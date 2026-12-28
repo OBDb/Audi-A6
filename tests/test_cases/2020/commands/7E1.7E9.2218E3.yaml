@@ -1,0 +1,23 @@
+command_id: 7E1.7E9.2218E3
+test_cases:
+- expected_values:
+    A6_MQB_DL382_CLUTCH_T_CALCULATED: 15
+  response: 7E9056218E3000F
+- expected_values:
+    A6_MQB_DL382_CLUTCH_T_CALCULATED: 16
+  response: 7E9056218E30010
+- expected_values:
+    A6_MQB_DL382_CLUTCH_T_CALCULATED: 23
+  response: 7E9056218E30017
+- expected_values:
+    A6_MQB_DL382_CLUTCH_T_CALCULATED: 27
+  response: 7E9056218E3001B
+- expected_values:
+    A6_MQB_DL382_CLUTCH_T_CALCULATED: 43
+  response: 7E9056218E3002B
+- expected_values:
+    A6_MQB_DL382_CLUTCH_T_CALCULATED: 44
+  response: 7E9056218E3002C
+- expected_values:
+    A6_MQB_DL382_CLUTCH_T_CALCULATED: 60
+  response: 7E9056218E3003C

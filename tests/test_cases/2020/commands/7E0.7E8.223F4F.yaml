@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.223F4F
+test_cases:
+- expected_values:
+    A6_CORR_FACTOR_OIL_T: 1
+  response: 7E805623F4F2000

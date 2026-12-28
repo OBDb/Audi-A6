@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.224417
+test_cases:
+- expected_values:
+    A6_THERMOSTAT_CMD: 38.79385
+  response: 7E8056244170C6A
