@@ -4,5 +4,5 @@ test_cases:
     A6_ATF_T: 29
   response: '7E90462210445'
 - expected_values:
-    A6_ATF_T: 59
-  response: '7E90462210463'
+    A6_ATF_T: 66
+  response: 7E9046221046A
