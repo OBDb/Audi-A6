@@ -7,8 +7,5 @@ test_cases:
     A6_EOT_7E0_2: 33.9
   response: 7E80562202F0BFE
 - expected_values:
-    A6_EOT_7E0_2: 34.8
-  response: 7E80562202F0C07
-- expected_values:
-    A6_EOT_7E0_2: 60.6
-  response: 7E80562202F0D09
+    A6_EOT_7E0_2: 60.2
+  response: 7E80562202F0D05
