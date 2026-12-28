@@ -8,7 +8,7 @@ test_cases:
   response: 7E8056211BD35F2
 - expected_values:
     A6_EOT_ECM: null
-  response: 7E8056211BD3AFE
+  response: 7E8056211BD3BFF
 - expected_values:
     A6_EOT_ECM: null
   response: 7E8056211BD3C00
