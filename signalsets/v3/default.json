@@ -849,7 +849,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1160"}, "freq": 1,
   "signals": [
-    {"id": "A6_ODO_HD", "path": "Trips", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilometers" }, "name": "Odometer, high resolution", "suggestedMetric": "odometer"}
+    {"id": "A6_ODO_HD", "path": "Trips", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilometers" }, "name": "Odometer, high resolution", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1161"}, "freq": 0.25,
   "signals": [
@@ -2041,7 +2041,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3803"}, "freq": 30, "filter": { "from": 2011, "to": 2018 },
   "signals": [
-    {"id": "A6_TDI_DPF_RATE", "path": "Emissions", "fmt": { "len": 16, "max": 4.964772, "div": 13200, "unit": "scalar" }, "name": "Particulate filter loading rate, grams per mile"}
+    {"id": "A6_TDI_DPF_RATE", "path": "Emissions", "fmt": { "len": 16, "max": 4.9648, "div": 13200, "unit": "scalar" }, "name": "Particulate filter loading rate, grams per mile"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "381D"}, "freq": 1,
   "signals": [
@@ -2097,7 +2097,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A4F"}, "freq": 30, "filter": { "from": 2011, "to": 2018 },
   "signals": [
-    {"id": "A6_TDI_DEF_AVG", "path": "Emissions", "fmt": { "len": 16, "max": 107.258592, "div": 611, "unit": "scalar" }, "name": "Mean diesel exhaust fluid use since refill, gallons per 1000 miles"}
+    {"id": "A6_TDI_DEF_AVG", "path": "Emissions", "fmt": { "len": 16, "max": 107.2586, "div": 611, "unit": "scalar" }, "name": "Mean diesel exhaust fluid use since refill, gallons per 1000 miles"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A59"}, "freq": 5, "filter": { "from": 2011, "to": 2018 },
   "signals": [
