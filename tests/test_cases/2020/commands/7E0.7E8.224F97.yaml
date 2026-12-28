@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.224F97
+test_cases:
+- expected_values:
+    A6_OIL_P_CTRL_VLV_ACTIVATION: 24.62
+  response: 7E805624F97099E
+- expected_values:
+    A6_OIL_P_CTRL_VLV_ACTIVATION: 48.53
+  response: 7E805624F9712F5
+- expected_values:
+    A6_OIL_P_CTRL_VLV_ACTIVATION: 48.73
+  response: 7E805624F971309
+- expected_values:
+    A6_OIL_P_CTRL_VLV_ACTIVATION: 56.6
+  response: 7E805624F97161C

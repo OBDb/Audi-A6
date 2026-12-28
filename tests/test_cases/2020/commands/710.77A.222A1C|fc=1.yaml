@@ -1,0 +1,32 @@
+command_id: 710.77A.222A1C|fc=1
+test_cases:
+- expected_values:
+    A6_GEN_CURRENT: 0
+  response: 77A05622A1C0000
+- expected_values:
+    A6_GEN_CURRENT: 40
+  response: 77A05622A1C0190
+- expected_values:
+    A6_GEN_CURRENT: 56
+  response: 77A05622A1C0230
+- expected_values:
+    A6_GEN_CURRENT: 84
+  response: 77A05622A1C0348
+- expected_values:
+    A6_GEN_CURRENT: 116
+  response: 77A05622A1C0488
+- expected_values:
+    A6_GEN_CURRENT: 144
+  response: 77A05622A1C05A0
+- expected_values:
+    A6_GEN_CURRENT: 176
+  response: 77A05622A1C06E0
+- expected_values:
+    A6_GEN_CURRENT: 184
+  response: 77A05622A1C0730
+- expected_values:
+    A6_GEN_CURRENT: 188
+  response: 77A05622A1C0758
+- expected_values:
+    A6_GEN_CURRENT: 192
+  response: 77A05622A1C0780

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.224418
+test_cases:
+- expected_values:
+    A6_THERMOSTAT_ACT: 39.19668
+  response: 7E8056244180C8B
+- expected_values:
+    A6_THERMOSTAT_ACT: 39.2333
+  response: 7E8056244180C8E
+- expected_values:
+    A6_THERMOSTAT_ACT: 39.25771
+  response: 7E8056244180C90
+- expected_values:
+    A6_THERMOSTAT_ACT: 39.29433
+  response: 7E8056244180C93
+- expected_values:
+    A6_THERMOSTAT_ACT: 39.33095
+  response: 7E8056244180C96
+- expected_values:
+    A6_THERMOSTAT_ACT: 94.09156
+  response: 7E8056244181E1C

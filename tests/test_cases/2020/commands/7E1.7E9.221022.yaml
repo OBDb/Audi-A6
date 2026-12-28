@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.221022
+test_cases:
+- expected_values:
+    A6_TCM_TQ_LOSSES: 119
+  response: '7E9056210220077'
+- expected_values:
+    A6_TCM_TQ_LOSSES: 122
+  response: 7E905621022007A
+- expected_values:
+    A6_TCM_TQ_LOSSES: 128
+  response: '7E9056210220080'
+- expected_values:
+    A6_TCM_TQ_LOSSES: 129
+  response: '7E9056210220081'
+- expected_values:
+    A6_TCM_TQ_LOSSES: 144
+  response: '7E9056210220090'
+- expected_values:
+    A6_TCM_TQ_LOSSES: 147
+  response: '7E9056210220093'

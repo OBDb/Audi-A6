@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222142|fc=1
+test_cases:
+- expected_values:
+    A6_SPEC_TQ_CLU_1_DATA: 5
+  response: '7E9056221420064'
+- expected_values:
+    A6_SPEC_TQ_CLU_1_DATA: -500
+  response: 7E905622142D8F0

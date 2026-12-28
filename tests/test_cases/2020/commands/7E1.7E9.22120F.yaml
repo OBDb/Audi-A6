@@ -1,0 +1,23 @@
+command_id: 7E1.7E9.22120F
+test_cases:
+- expected_values:
+    A6_C7_CLUTCH_0_T_CALCULATED: 1.5
+  response: 7E90562120F000F
+- expected_values:
+    A6_C7_CLUTCH_0_T_CALCULATED: 1.6
+  response: 7E90562120F0010
+- expected_values:
+    A6_C7_CLUTCH_0_T_CALCULATED: 2.2
+  response: 7E90562120F0016
+- expected_values:
+    A6_C7_CLUTCH_0_T_CALCULATED: 2.7
+  response: 7E90562120F001B
+- expected_values:
+    A6_C7_CLUTCH_0_T_CALCULATED: 2.8
+  response: 7E90562120F001C
+- expected_values:
+    A6_C7_CLUTCH_0_T_CALCULATED: 4.3
+  response: 7E90562120F002B
+- expected_values:
+    A6_C7_CLUTCH_0_T_CALCULATED: 4.4
+  response: 7E90562120F002C

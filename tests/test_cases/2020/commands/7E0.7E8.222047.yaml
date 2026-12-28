@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222047
+test_cases:
+- expected_values:
+    A6_INJ_QTY_DEV_CYL_4: 0
+  response: '7E8056220470000'
+- expected_values:
+    A6_INJ_QTY_DEV_CYL_4: -0.1
+  response: 7E805622047FFF6
+- expected_values:
+    A6_INJ_QTY_DEV_CYL_4: -0.01
+  response: 7E805622047FFFF

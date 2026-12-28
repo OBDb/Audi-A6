@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22028D
+test_cases:
+- expected_values:
+    A6_ECU_TEMP: 296.2
+  response: 7E80562028D0B92
+- expected_values:
+    A6_ECU_TEMP: 306.9
+  response: 7E80562028D0BFD
+- expected_values:
+    A6_ECU_TEMP: 307.5
+  response: 7E80562028D0C03

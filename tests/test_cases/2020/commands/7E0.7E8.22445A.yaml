@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22445A
+test_cases:
+- expected_values:
+    A6_CHG_AIR_COOLER_INLET_P_1_1: 1004.6
+  response: 7E80562445A139F
+- expected_values:
+    A6_CHG_AIR_COOLER_INLET_P_1_1: 1075
+  response: 7E80562445A14FF
+- expected_values:
+    A6_CHG_AIR_COOLER_INLET_P_1_1: 1075.2
+  response: 7E80562445A1500

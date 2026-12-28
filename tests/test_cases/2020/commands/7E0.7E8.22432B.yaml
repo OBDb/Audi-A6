@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22432B
+test_cases:
+- expected_values:
+    A6_CHG_P_BEFORE_ACT: 200
+  response: 7E80562432B0320
+- expected_values:
+    A6_CHG_P_BEFORE_ACT: 1087.75
+  response: 7E80562432B10FF
+- expected_values:
+    A6_CHG_P_BEFORE_ACT: 1088
+  response: 7E80562432B1100
