@@ -7,5 +7,5 @@ test_cases:
     A6_RPM: 1151.5
   response: 7E80562F40C11FE
 - expected_values:
-    A6_RPM: 1828
-  response: 7E80562F40C1C90
+    A6_RPM: 2182
+  response: 7E80562F40C2218
