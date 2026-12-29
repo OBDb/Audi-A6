@@ -20,10 +20,6 @@
   "signals": [
     {"id": "A6_TP_RR", "path": "Tires", "fmt": {"bix": 40, "len": 8, "max": 6.375, "div": 40, "unit": "bars" }, "name": "Rear right tire pressure", "suggestedMetric": "rearRightTirePressure"}
   ]},
-{ "hdr": "710", "dbg": true, "cmd": {"22": "2A0A"}, "freq": 30,
-  "signals": [
-    {"id": "A6_ODO", "path": "Trips", "fmt": { "len": 32, "max": 255, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
-  ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "123A"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017, 2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A6_BZE_Q_LAD",  "path": "Engine", "fmt": {           "len": 32, "max": 429496729, "div": 10, "unit": "ampereHours" }, "name": "Bze_q_lad"},
@@ -45,9 +41,17 @@
   "signals": [
     {"id": "A6_BAT_CURRENT_FILTERED", "path": "Battery", "fmt": { "len": 24, "max": 13777, "min": -3000, "div": 1000, "add": -3000, "unit": "amps" }, "name": "Battery current filtered"}
   ]},
-{ "hdr": "710", "rax": "77A", "cmd": {"22": "2A09"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2017, 2018, 2019], "from": 2021 },
+{ "hdr": "710", "rax": "77A", "cmd": {"22": "2A09"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2017, 2018] },
   "signals": [
     {"id": "A6_SSB_C", "path": "Battery", "fmt": { "len": 24, "max": 13777.215, "min": -3000, "div": 1000, "add": -3000, "unit": "amps" }, "name": "Start/stop battery current"}
+  ]},
+{ "hdr": "710", "rax": "77A", "cmd": {"22": "2A09"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "years": [2019], "from": 2021 },
+  "signals": [
+    {"id": "A6_SSB_C_32", "path": "Battery", "fmt": { "len": 32, "max": 1000, "min": -1000, "div": 1000, "sign": true, "unit": "amps" }, "name": "Start/stop battery current"}
+  ]},
+{ "hdr": "710", "rax": "77A", "dbg": true, "cmd": {"22": "2A0A"}, "freq": 5,
+  "signals": [
+    {"id": "A6_BAT_SENSOR_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "12V battery sensor temperature"}
   ]},
 { "hdr": "710", "rax": "77A", "cmd": {"22": "2A0B"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2017, 2018, 2019], "from": 2021 },
   "signals": [
@@ -77,9 +81,13 @@
   "signals": [
     {"id": "A6_ENERGY_BALANCE_LAST", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "ampereHours" }, "name": "Energy balance of last driving cycle"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A17"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017, 2018, 2019], "from": 2021 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A17"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2015, "years": [2017, 2018] },
   "signals": [
-    {"id": "A6_OVERALL_ENERGY", "path": "Engine", "fmt": { "len": 24, "max": 8808037, "min": -8808038, "mul": 21, "div": 20, "sign": true, "unit": "ampereHours" }, "name": "Overall energy balance"}
+    {"id": "A6_OVERALL_ENERGY", "path": "Engine", "fmt": { "len": 24, "max": 1667721.5, "min": -10000, "div": 10, "add": -10000, "unit": "ampereHours" }, "name": "Overall energy balance"}
+  ]},
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A17"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "years": [2019], "from": 2021 },
+  "signals": [
+    {"id": "A6_OVERALL_ENERGY_2", "path": "Engine", "fmt": { "len": 24, "max": 1677221.5, "min": -500, "div": 10, "add": -500, "unit": "ampereHours" }, "name": "Overall energy balance"}
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A18"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017, 2018, 2019], "from": 2021 },
   "signals": [
@@ -91,7 +99,7 @@
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A1D"}, "freq": 1, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
-    {"id": "A6_BAT_ACID", "path": "Battery", "fmt": { "len": 8, "max": 2559, "mul": 10, "add": 9, "unit": "percent" }, "name": "Battery acid stratification"}
+    {"id": "A6_BAT_ACID", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Battery acid stratification"}
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A25"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017, 2018, 2019], "from": 2021 },
   "signals": [
