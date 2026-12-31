@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     A6_PQ35_DIST_LAST_REGEN: 193.652
   response: 7E8076211560002F474
+- expected_values:
+    A6_PQ35_DIST_LAST_REGEN: 193.653
+  response: 7E8076211560002F475
+- expected_values:
+    A6_PQ35_DIST_LAST_REGEN: 193.667
+  response: 7E8076211560002F483
+- expected_values:
+    A6_PQ35_DIST_LAST_REGEN: 193.668
+  response: 7E8076211560002F484
+- expected_values:
+    A6_PQ35_DIST_LAST_REGEN: 193.669
+  response: 7E8076211560002F485
+- expected_values:
+    A6_PQ35_DIST_LAST_REGEN: 193.674
+  response: 7E8076211560002F48A

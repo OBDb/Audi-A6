@@ -1,5 +1,17 @@
 command_id: 7E0.7E8.221B02
 test_cases:
 - expected_values:
+    A6_OIL_P_SENS_RAW: 600
+  response: 7E805621B020258
+- expected_values:
+    A6_OIL_P_SENS_RAW: 603
+  response: 7E805621B02025B
+- expected_values:
+    A6_OIL_P_SENS_RAW: 606
+  response: 7E805621B02025E
+- expected_values:
     A6_OIL_P_SENS_RAW: 607
   response: 7E805621B02025F
+- expected_values:
+    A6_OIL_P_SENS_RAW: 615
+  response: 7E805621B020267

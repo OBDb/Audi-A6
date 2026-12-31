@@ -1,5 +1,17 @@
 command_id: 7E0.7E8.221023
 test_cases:
 - expected_values:
+    A6_AC_COMP_TQ_REQ: 1.3
+  response: 7E805621023000D
+- expected_values:
+    A6_AC_COMP_TQ_REQ: 1.4
+  response: 7E805621023000E
+- expected_values:
     A6_AC_COMP_TQ_REQ: 1.7
   response: '7E8056210230011'
+- expected_values:
+    A6_AC_COMP_TQ_REQ: 2
+  response: '7E8056210230014'
+- expected_values:
+    A6_AC_COMP_TQ_REQ: 2.1
+  response: '7E8056210230015'

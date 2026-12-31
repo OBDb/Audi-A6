@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.222105
+test_cases:
+- expected_values:
+    A6_TQ_TRANSMITTING: 17
+  response: 7E90562210500AA

@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     A6_INJ_AMOUNT_DEV_CYL_5: 0.09
   response: '7E8056211070009'
+- expected_values:
+    A6_INJ_AMOUNT_DEV_CYL_5: 0.1
+  response: 7E805621107000A
+- expected_values:
+    A6_INJ_AMOUNT_DEV_CYL_5: 0.11
+  response: 7E805621107000B
+- expected_values:
+    A6_INJ_AMOUNT_DEV_CYL_5: 0.14
+  response: 7E805621107000E
+- expected_values:
+    A6_INJ_AMOUNT_DEV_CYL_5: 0.16
+  response: '7E8056211070010'

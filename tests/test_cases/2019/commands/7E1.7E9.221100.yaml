@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221100
+test_cases:
+- expected_values:
+    A6_ADPT_INFLATION_TIME: 100
+  response: 7E905621100000A

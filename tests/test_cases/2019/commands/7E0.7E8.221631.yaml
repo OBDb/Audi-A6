@@ -1,5 +1,17 @@
 command_id: 7E0.7E8.221631
 test_cases:
 - expected_values:
+    A6_PRE_INJ_3_START: 4.43855
+  response: 7E80562163100CA
+- expected_values:
+    A6_PRE_INJ_3_START: 4.46052
+  response: 7E80562163100CB
+- expected_values:
     A6_PRE_INJ_3_START: 4.48249
   response: 7E80562163100CC
+- expected_values:
+    A6_PRE_INJ_3_START: 4.52644
+  response: 7E80562163100CE
+- expected_values:
+    A6_PRE_INJ_3_START: 4.54841
+  response: 7E80562163100CF

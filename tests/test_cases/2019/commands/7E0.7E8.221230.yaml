@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.221230
 test_cases:
 - expected_values:
+    A6_WIV_MAX_OIL_LEVEL: 1.86
+  response: 7E80562123001D1
+- expected_values:
+    A6_WIV_MAX_OIL_LEVEL: 1.864
+  response: 7E80562123001D2
+- expected_values:
     A6_WIV_MAX_OIL_LEVEL: 1.868
   response: 7E80562123001D3
+- expected_values:
+    A6_WIV_MAX_OIL_LEVEL: 1.872
+  response: 7E80562123001D4

@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22103D
+test_cases:
+- expected_values:
+    A6_ODO_7E1_2: 147434
+  response: 7E90662103D023FEA

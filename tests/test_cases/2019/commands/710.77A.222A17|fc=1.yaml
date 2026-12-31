@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A6_OVERALL_ENERGY: 5349.75
   response: 77A06622A170013E7
+- expected_values:
+    A6_OVERALL_ENERGY: 5350.8
+  response: 77A06622A170013E8

@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22211A
+test_cases:
+- expected_values:
+    A6_MAX_PERMISSIBLE_ENG: 441
+  response: 7E90562211A01B9

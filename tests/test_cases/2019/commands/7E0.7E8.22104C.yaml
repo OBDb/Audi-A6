@@ -1,5 +1,20 @@
 command_id: 7E0.7E8.22104C
 test_cases:
 - expected_values:
+    A6_AIR_MASS_SPEC: 234.2
+  response: 7E80562104C0926
+- expected_values:
+    A6_AIR_MASS_SPEC: 238.9
+  response: 7E80562104C0955
+- expected_values:
+    A6_AIR_MASS_SPEC: 239
+  response: 7E80562104C0956
+- expected_values:
+    A6_AIR_MASS_SPEC: 240
+  response: 7E80562104C0960
+- expected_values:
     A6_AIR_MASS_SPEC: 240.4
   response: 7E80562104C0964
+- expected_values:
+    A6_AIR_MASS_SPEC: 250.5
+  response: 7E80562104C09C9

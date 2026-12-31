@@ -1,0 +1,7 @@
+command_id: 7E1.7E9.221110
+test_cases:
+- expected_values:
+    A6_PQ35_WORKING_HOURS: 2609.78916
+  response: |-
+    7E9100D621110000000
+    7E9211C000000000007

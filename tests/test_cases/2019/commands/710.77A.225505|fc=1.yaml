@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A6_STEER_WHL_T: 66
   response: 77A056255054200
+- expected_values:
+    A6_STEER_WHL_T: 67
+  response: 77A056255054300

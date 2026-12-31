@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A6_PQ35_COOL_FAN_2_DUTY: 34.76
   response: 7E8056211140D94
+- expected_values:
+    A6_PQ35_COOL_FAN_2_DUTY: 35.15
+  response: 7E8056211140DBB
+- expected_values:
+    A6_PQ35_COOL_FAN_2_DUTY: 37.49
+  response: 7E8056211140EA5

@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     A6_EOT_PULS: 68
   response: 7E80562179E0D53
+- expected_values:
+    A6_EOT_PULS: 68.5
+  response: 7E80562179E0D58
+- expected_values:
+    A6_EOT_PULS: 69.3
+  response: 7E80562179E0D60
+- expected_values:
+    A6_EOT_PULS: 70.1
+  response: 7E80562179E0D68
+- expected_values:
+    A6_EOT_PULS: 70.5
+  response: 7E80562179E0D6C

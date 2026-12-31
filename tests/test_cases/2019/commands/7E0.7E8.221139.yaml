@@ -1,5 +1,20 @@
 command_id: 7E0.7E8.221139
 test_cases:
 - expected_values:
+    A6_MEAN_INJ_QUANTITY: 6.46
+  response: '7E8056211390286'
+- expected_values:
+    A6_MEAN_INJ_QUANTITY: 6.53
+  response: 7E805621139028D
+- expected_values:
     A6_MEAN_INJ_QUANTITY: 6.6
   response: '7E8056211390294'
+- expected_values:
+    A6_MEAN_INJ_QUANTITY: 6.67
+  response: 7E805621139029B
+- expected_values:
+    A6_MEAN_INJ_QUANTITY: 7.16
+  response: 7E80562113902CC
+- expected_values:
+    A6_MEAN_INJ_QUANTITY: 9.08
+  response: 7E805621139038C

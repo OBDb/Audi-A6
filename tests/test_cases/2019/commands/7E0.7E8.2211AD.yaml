@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.2211AD
 test_cases:
 - expected_values:
+    A6_MAF_CMD: 290.1
+  response: 7E8056211AD0B55
+- expected_values:
+    A6_MAF_CMD: 290.5
+  response: 7E8056211AD0B59
+- expected_values:
+    A6_MAF_CMD: 291
+  response: 7E8056211AD0B5E
+- expected_values:
     A6_MAF_CMD: 291.5
   response: 7E8056211AD0B63

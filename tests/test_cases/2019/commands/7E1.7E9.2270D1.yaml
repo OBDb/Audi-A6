@@ -1,0 +1,6 @@
+command_id: 7E1.7E9.2270D1
+test_cases:
+- expected_values:
+    A6_SHIFT_PROCCESS: 1
+    A6_SHIFT_PROCCESS_TGT: 1
+  response: 7E9056270D10101

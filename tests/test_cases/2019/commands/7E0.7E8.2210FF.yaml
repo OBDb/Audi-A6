@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     A6_PQ35_INJ_DEV_CYL_1: -0.17
   response: 7E8056210FFFFEF
+- expected_values:
+    A6_PQ35_INJ_DEV_CYL_1: -0.15
+  response: 7E8056210FFFFF1
+- expected_values:
+    A6_PQ35_INJ_DEV_CYL_1: -0.1
+  response: 7E8056210FFFFF6
+- expected_values:
+    A6_PQ35_INJ_DEV_CYL_1: -0.04
+  response: 7E8056210FFFFFC

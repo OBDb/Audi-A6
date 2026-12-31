@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A6_PQ35_BOOST_P_CMD: 1023
   response: 7E80562114903FF
+- expected_values:
+    A6_PQ35_BOOST_P_CMD: 1028
+  response: '7E8056211490404'
+- expected_values:
+    A6_PQ35_BOOST_P_CMD: 1080
+  response: '7E8056211490438'

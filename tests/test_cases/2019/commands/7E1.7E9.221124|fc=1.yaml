@@ -1,0 +1,7 @@
+command_id: 7E1.7E9.221124|fc=1
+test_cases:
+- expected_values:
+    A6_CLU_1_HI_ADPT_POINT: 2.225
+  response: |-
+    7E9100D62112408B107
+    7E921051023022E1442

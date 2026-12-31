@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     A6_MAF_THROUGH_THROTTLE: 6435.9
   response: 7E8056211ACFB67
+- expected_values:
+    A6_MAF_THROUGH_THROTTLE: 6438
+  response: 7E8056211ACFB7C
+- expected_values:
+    A6_MAF_THROUGH_THROTTLE: 6447.5
+  response: 7E8056211ACFBDB
+- expected_values:
+    A6_MAF_THROUGH_THROTTLE: 6456.3
+  response: 7E8056211ACFC33

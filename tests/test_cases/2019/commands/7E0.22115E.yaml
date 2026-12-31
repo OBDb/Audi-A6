@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A6_PQ35_TIME_LAST_REGEN: 1.2503642383691933e-06
   response: 7E80762115E0000312B
+- expected_values:
+    A6_PQ35_TIME_LAST_REGEN: 1.2608940396933479e-06
+  response: 7E80762115E00003195
