@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221798
+test_cases:
+- expected_values:
+    A6_MQB_CHARGE_AIR_T_TUBROCHARGER_OUTLET_CALCULATED: 10.8
+  response: 7E8056217980B17
