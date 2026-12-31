@@ -1,5 +1,20 @@
 command_id: 7E0.7E8.221065
 test_cases:
 - expected_values:
+    A6_CYL_HEAD_T_ACT: 475.9
+  response: 7E8056210651D42
+- expected_values:
+    A6_CYL_HEAD_T_ACT: 476.5
+  response: 7E8056210651D48
+- expected_values:
+    A6_CYL_HEAD_T_ACT: 500.9
+  response: 7E8056210651E3C
+- expected_values:
+    A6_CYL_HEAD_T_ACT: 509.5
+  response: 7E8056210651E92
+- expected_values:
+    A6_CYL_HEAD_T_ACT: 525.3
+  response: 7E8056210651F30
+- expected_values:
     A6_CYL_HEAD_T_ACT: 542.4
   response: 7E8056210651FDB

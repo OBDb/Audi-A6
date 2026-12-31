@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A6_BAT_INTERNAL_RES_RAW: 11.4
   response: 77A04622A2539
+- expected_values:
+    A6_BAT_INTERNAL_RES_RAW: 11.6
+  response: 77A04622A253A

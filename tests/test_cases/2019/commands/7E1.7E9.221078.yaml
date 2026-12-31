@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221078
+test_cases:
+- expected_values:
+    A6_PQ35_CLUTCH_2_CHAR_CURVE_SHIFT: 0.7546
+  response: '7E90762107802038525'

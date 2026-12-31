@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.22105E
 test_cases:
 - expected_values:
+    A6_PQ35_BAT_V_2: 11.88
+  response: 7E80562105E0252
+- expected_values:
     A6_PQ35_BAT_V_2: 11.9
   response: 7E80562105E0253
+- expected_values:
+    A6_PQ35_BAT_V_2: 13.2
+  response: 7E80562105E0294
+- expected_values:
+    A6_PQ35_BAT_V_2: 14.38
+  response: 7E80562105E02CF

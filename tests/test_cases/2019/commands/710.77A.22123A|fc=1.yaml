@@ -6,3 +6,9 @@ test_cases:
   response: |-
     77A100B62123A0002E6
     77A21320002A8B3AAAA
+- expected_values:
+    A6_BZE_Q_ELAD: 17426
+    A6_BZE_Q_LAD: 19000.4
+  response: |-
+    77A100B62123A0002E6
+    77A21340002A8B4AAAA

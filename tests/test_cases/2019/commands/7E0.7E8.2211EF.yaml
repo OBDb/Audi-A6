@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     A6_P_BEFORE_THROTTLE: 171.44525
   response: 7E8056211EF1125
+- expected_values:
+    A6_P_BEFORE_THROTTLE: 171.67962
+  response: 7E8056211EF112B
+- expected_values:
+    A6_P_BEFORE_THROTTLE: 173.08587
+  response: 7E8056211EF114F
+- expected_values:
+    A6_P_BEFORE_THROTTLE: 176.56244
+  response: 7E8056211EF11A8
+- expected_values:
+    A6_P_BEFORE_THROTTLE: 177.03119
+  response: 7E8056211EF11B4

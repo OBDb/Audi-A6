@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22102A
+test_cases:
+- expected_values:
+    A6_CURRENT_N443_P_CTRL_7_P: 733.1
+  response: 7E90562102A1CA3

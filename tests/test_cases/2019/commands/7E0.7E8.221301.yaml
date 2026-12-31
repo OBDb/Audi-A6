@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.221301
 test_cases:
 - expected_values:
+    A6_PQ35_LIM_SMOKE: 138.2
+  response: '7E8056213010566'
+- expected_values:
     A6_PQ35_LIM_SMOKE: 138.3
   response: '7E8056213010567'
+- expected_values:
+    A6_PQ35_LIM_SMOKE: 138.4
+  response: '7E8056213010568'
+- expected_values:
+    A6_PQ35_LIM_SMOKE: 138.6
+  response: 7E805621301056A

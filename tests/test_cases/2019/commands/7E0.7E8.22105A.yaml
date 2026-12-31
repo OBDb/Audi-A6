@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     A6_BAT_V: 56.84
   response: 7E80562105A0B1A
+- expected_values:
+    A6_BAT_V: 56.94
+  response: 7E80562105A0B1F
+- expected_values:
+    A6_BAT_V: 56.98
+  response: 7E80562105A0B21
+- expected_values:
+    A6_BAT_V: 57
+  response: 7E80562105A0B22
+- expected_values:
+    A6_BAT_V: 57.02
+  response: 7E80562105A0B23

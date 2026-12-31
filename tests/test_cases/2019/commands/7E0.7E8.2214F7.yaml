@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.2214F7
 test_cases:
 - expected_values:
+    A6_PQ35_EXHAUST_GAS_T_SENSOR_2: 152.7
+  response: 7E8056214F710A2
+- expected_values:
+    A6_PQ35_EXHAUST_GAS_T_SENSOR_2: 153.9
+  response: 7E8056214F710AE
+- expected_values:
     A6_PQ35_EXHAUST_GAS_T_SENSOR_2: 156.2
   response: 7E8056214F710C5
+- expected_values:
+    A6_PQ35_EXHAUST_GAS_T_SENSOR_2: 156.8
+  response: 7E8056214F710CB

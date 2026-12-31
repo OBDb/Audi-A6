@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     A6_PQ35_ENGINE_OIL_T_2: 69.6
   response: 7E80562179C0D63
+- expected_values:
+    A6_PQ35_ENGINE_OIL_T_2: 69.7
+  response: 7E80562179C0D64
+- expected_values:
+    A6_PQ35_ENGINE_OIL_T_2: 70.4
+  response: 7E80562179C0D6B
+- expected_values:
+    A6_PQ35_ENGINE_OIL_T_2: 71.3
+  response: 7E80562179C0D74
+- expected_values:
+    A6_PQ35_ENGINE_OIL_T_2: 71.6
+  response: 7E80562179C0D77

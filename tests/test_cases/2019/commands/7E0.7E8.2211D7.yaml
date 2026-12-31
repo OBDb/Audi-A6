@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.2211D7
 test_cases:
 - expected_values:
+    A6_HIGH_FUEL_P_CMD: 10.159
+  response: 7E8056211D74F5E
+- expected_values:
     A6_HIGH_FUEL_P_CMD: 10.16
   response: 7E8056211D74F60
+- expected_values:
+    A6_HIGH_FUEL_P_CMD: 10.1625
+  response: 7E8056211D74F65
+- expected_values:
+    A6_HIGH_FUEL_P_CMD: 10.1665
+  response: 7E8056211D74F6D

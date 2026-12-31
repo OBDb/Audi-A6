@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.221044
 test_cases:
 - expected_values:
+    A6_DPF_SFC_T: 151.9
+  response: 7E805621044109A
+- expected_values:
     A6_DPF_SFC_T: 168.6
   response: '7E8056210441141'

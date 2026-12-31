@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     A6_MAIN_CAT_AGING: 0.04013
   response: 7E8056214F9335E
+- expected_values:
+    A6_MAIN_CAT_AGING: 0.04028
+  response: 7E8056214F93390
+- expected_values:
+    A6_MAIN_CAT_AGING: 0.04044
+  response: 7E8056214F933C2
+- expected_values:
+    A6_MAIN_CAT_AGING: 0.04059
+  response: 7E8056214F933F4
+- expected_values:
+    A6_MAIN_CAT_AGING: 0.04097
+  response: 7E8056214F93471
+- expected_values:
+    A6_MAIN_CAT_AGING: 0.04105
+  response: 7E8056214F9348A

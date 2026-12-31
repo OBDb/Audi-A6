@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.2218C0
 test_cases:
 - expected_values:
+    A6_DPF_SOOT_VOLUME_EXH_M_3: 0.26
+  response: 7E8056218C0001A
+- expected_values:
     A6_DPF_SOOT_VOLUME_EXH_M_3: 0.27
   response: 7E8056218C0001B
+- expected_values:
+    A6_DPF_SOOT_VOLUME_EXH_M_3: 0.28
+  response: 7E8056218C0001C

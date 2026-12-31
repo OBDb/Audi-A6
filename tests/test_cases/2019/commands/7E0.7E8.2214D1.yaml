@@ -1,5 +1,20 @@
 command_id: 7E0.7E8.2214D1
 test_cases:
 - expected_values:
+    A6_PQ35_PRE_INJ_2_DURATION: 0.4088
+  response: 7E8056214D103FE
+- expected_values:
+    A6_PQ35_PRE_INJ_2_DURATION: 0.4108
+  response: 7E8056214D10403
+- expected_values:
+    A6_PQ35_PRE_INJ_2_DURATION: 0.422
+  response: 7E8056214D1041F
+- expected_values:
+    A6_PQ35_PRE_INJ_2_DURATION: 0.4232
+  response: 7E8056214D10422
+- expected_values:
     A6_PQ35_PRE_INJ_2_DURATION: 0.4296
   response: 7E8056214D10432
+- expected_values:
+    A6_PQ35_PRE_INJ_2_DURATION: 0.4364
+  response: 7E8056214D10443

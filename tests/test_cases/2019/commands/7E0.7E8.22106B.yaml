@@ -1,5 +1,17 @@
 command_id: 7E0.7E8.22106B
 test_cases:
 - expected_values:
+    A6_PQ35_LIM_TRQ: 137.3
+  response: 7E80562106B055D
+- expected_values:
+    A6_PQ35_LIM_TRQ: 138
+  response: 7E80562106B0564
+- expected_values:
     A6_PQ35_LIM_TRQ: 138.1
   response: 7E80562106B0565
+- expected_values:
+    A6_PQ35_LIM_TRQ: 138.2
+  response: 7E80562106B0566
+- expected_values:
+    A6_PQ35_LIM_TRQ: 162.3
+  response: 7E80562106B0657

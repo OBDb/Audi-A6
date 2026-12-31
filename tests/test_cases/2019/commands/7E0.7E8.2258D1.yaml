@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2258D1
+test_cases:
+- expected_values:
+    A6_ENG_OIL_LEVEL: 19.98
+  response: |-
+    7E810116258D100023D
+    7E8212500023D2507CE
+    7E82204030007000000

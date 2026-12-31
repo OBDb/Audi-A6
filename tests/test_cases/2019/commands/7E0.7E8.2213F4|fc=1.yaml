@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2213F4|fc=1
+test_cases:
+- expected_values:
+    A6_KNOCK_RETARD_CYL_3: -36
+  response: 7E8056213F42000

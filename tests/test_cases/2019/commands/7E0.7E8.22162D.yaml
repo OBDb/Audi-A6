@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     A6_PQ35_FUEL_T: 12.8
   response: 7E80562162D0B2B
+- expected_values:
+    A6_PQ35_FUEL_T: 12.9
+  response: 7E80562162D0B2C
+- expected_values:
+    A6_PQ35_FUEL_T: 13
+  response: 7E80562162D0B2D
+- expected_values:
+    A6_PQ35_FUEL_T: 13.1
+  response: 7E80562162D0B2E

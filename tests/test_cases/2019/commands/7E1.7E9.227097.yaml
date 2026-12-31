@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.227097
+test_cases:
+- expected_values:
+    A6_ADPT_CNT_FAST_FILL_E: 62
+  response: 7E9046270973E

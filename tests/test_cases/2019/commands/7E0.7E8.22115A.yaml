@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     A6_PQ35_DPF_FUEL_CON_REGEN: 11.06
   response: 7E80562115A0452
+- expected_values:
+    A6_PQ35_DPF_FUEL_CON_REGEN: 11.08
+  response: 7E80562115A0454
+- expected_values:
+    A6_PQ35_DPF_FUEL_CON_REGEN: 11.1
+  response: 7E80562115A0456
+- expected_values:
+    A6_PQ35_DPF_FUEL_CON_REGEN: 11.11
+  response: 7E80562115A0457
+- expected_values:
+    A6_PQ35_DPF_FUEL_CON_REGEN: 11.12
+  response: 7E80562115A0458
