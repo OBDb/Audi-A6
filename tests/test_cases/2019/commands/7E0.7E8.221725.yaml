@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221725
+test_cases:
+- expected_values:
+    A6_EARLY_IGN_CNT_CYL_2: 5336
+  response: 7E80562172514D8
